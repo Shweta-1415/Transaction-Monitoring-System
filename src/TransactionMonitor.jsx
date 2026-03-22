@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef, useCallback } from "react";
+import { useState, useEffect, useCallback } from "react";
 import {
   AreaChart, Area, BarChart, Bar, LineChart, Line,
   PieChart, Pie, Cell, XAxis, YAxis, Tooltip,
@@ -213,12 +213,12 @@ export default function TransactionMonitor() {
         <div style={{ display: "flex", gap: 4, background: C.bg, padding: 4, borderRadius: 10, border: `1px solid ${C.border}` }}>
           {[["feed","⚡ Live Feed"], ["analytics","📊 Analytics"], ["alerts", `🚨 Alerts${alerts.length > 0 ? ` (${alerts.length})` : ""}`]].map(([key, label]) => (
             <button key={key} className="nav-tab" onClick={() => setTab(key)} style={{
-              padding: "7px 18px", borderRadius: 7, fontSize: 13, fontWeight: 600, background: "none",
+              padding: "7px 18px", borderRadius: 7, fontSize: 13, fontWeight: 600,
               color: tab === key ? C.surface : C.muted,
               background: tab === key ? C.accent : "transparent",
               boxShadow: tab === key ? `0 2px 8px ${C.accent}44` : "none",
             }}>{label}</button>
-          ))}
+            ))}
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
